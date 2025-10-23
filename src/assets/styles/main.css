@@ -1,0 +1,345 @@
+body {
+  background-color: #fff;
+  color: #000;
+  font-family: "Calibri", "Segoe UI", sans-serif;
+}
+
+.voice-section h2,
+.voice-section h3 {
+  color: #000;
+  text-transform: uppercase;
+}
+
+.voice-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-align: justify;
+  margin-bottom: 1rem;
+}
+
+.voice-section {
+  border-top: 2px solid #000;
+  padding-top: 20px;
+}
+
+.script-section {
+  background-color: #fdfdfd;
+  border: 2px solid #e0e0e0;
+}
+
+.script-box p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.script-box strong {
+  color: #007bff;
+}
+
+.script-box em {
+  color: #555;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .voice-section img {
+    width: 100%;
+    height: auto;
+  }
+
+  .script-box p {
+    font-size: 1rem;
+  }
+}
+.voice-highlight {
+  font-size: 1.3rem;         /* Increase font size */
+  font-weight: 700;          /* Make text bold */
+  color: #1a1a1a;            /* Darker text for emphasis */
+  margin-top: 30px;
+  line-height: 1.8;          /* Better readability */
+  text-align: justify;       /* Clean alignment */
+}
+/* Section Container */
+.voice-section {
+  background: linear-gradient(135deg, #f0f7ff, #ffffff); /* Soft blue-white gradient */
+  padding: 50px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.voice-section:hover {
+  transform: translateY(-3px);
+}
+
+/* Title Styling */
+.voice-section h2 {
+  font-size: 2rem;
+  color: #007bff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Subheading */
+.voice-section h3 {
+  font-size: 1.5rem;
+  color: #0056b3;
+  border-left: 5px solid #007bff;
+  padding-left: 10px;
+  margin-top: 40px;
+}
+
+/* Paragraph Styling */
+voice-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: justify;
+  padding: 5px 10px;                /* 👈 add same padding always */
+  border-radius: 10px;              /* keep rounded corners */
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Optional subtle hover effect for paragraphs */
+.voice-text:hover {
+  background-color: #f0f8ff;        /* soft blue on hover */
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.2); /* gentle hover glow */
+}
+/* Main Container Background */
+.nonvoice-section {
+  background: linear-gradient(135deg, #fffefb, #fef7f0);
+  padding: 50px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Text Blocks */
+.nonvoice-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+/* Online Section Background */
+.online-bg {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  border-left: 6px solid #1976d2;
+}
+
+/* Offline Section Background */
+.offline-bg {
+  background: linear-gradient(135deg, #f1f8e9, #c5e1a5);
+  border-left: 6px solid #558b2f;
+}
+
+/* List Styling */
+.nonvoice-list {
+  list-style-type: "⮚ ";
+  padding-left: 20px;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #444;
+}
+
+/* Section Headings */
+.nonvoice-subsection h5 {
+  font-size: 1.4rem;
+  color: #0d47a1;
+}
+
+.nonvoice-subsection h6 {
+  font-size: 1.1rem;
+  margin-top: 5px;
+  color: #555;
+}
+
+/* New background and text color for the new offline section */
+.new-offline-bg {
+  background-color: #1a1a2e; /* Dark blue/purple background */
+  color: #ffffff; /* White text */
+}
+
+.new-offline-bg ul li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+/* Apply a clean modern font */
+.about-section {
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  color: #333;
+  border-left: 6px solid #0d6efd;
+  font-family: 'Roboto', 'Arial', sans-serif; /* changed font here */
+}
+
+.about-text {
+  font-size: 1.10rem;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  color: #444;text-align: justify;
+}
+
+.about-title {
+  font-family: 'Poppins', 'Arial', sans-serif; /* optional: different font for heading */
+  color: #0d6efd;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 20px;
+  }
+
+  .about-text {
+    font-size: 2rem;text-align: justify;
+  }
+}
+
+
+/* Founder & CEO Section */
+.founder-section {
+  background-color: #f0f4f8; /* Light background for emphasis */
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 30px;
+  border-left: 6px solid #0d6efd;text-align: justify;
+}
+
+.founder-section p {
+  color: #222;text-align: justify;
+}
+
+.founder-name {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #0d6efd;
+  margin-bottom: 10px;text-align: justify;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-section {
+    padding: 20px;
+  }
+
+  .about-text {
+    font-size: 1rem;text-align: justify;
+  }
+
+  .founder-section {
+    padding: 20px;text-align: justify;
+  }
+}
+/* Employees Section */
+.employees-section {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 50px;
+  text-align: justify;
+}
+
+.employees-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+}
+
+.employees-text {
+  flex: 1;
+  text-align: justify;
+}
+
+.employees-text h3 {
+  color: #0d6efd;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+.employees-text p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #444;
+  text-align: justify;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .employees-section {
+    flex-direction: column;
+    text-align: center;
+    text-align: justify;
+  }
+
+  .employees-image {
+    margin-bottom: 20px;
+    text-align: justify;
+  }
+}
+.journey-section {
+  background-color: #f0f4f8; /* subtle light background */
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 6px solid #0d6efd;
+  text-align: justify;
+}
+
+.journey-text {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #444;
+  text-align: justify;
+}
+
+.journey-section h3 {
+  color: #0d6efd;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .journey-section {
+    padding: 20px;
+    text-align: justify;
+  }
+
+  .journey-text {
+    font-size: 1rem;
+    text-align: justify;
+  }
+}
+.chooseus-section {
+  background-color: #f9f9f9; /* light background */
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 6px solid #0d6efd;
+  text-align: justify;
+}
+
+.chooseus-text {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+/* Why Choose Us Section */
+.chooseus-text {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 15px;
+  text-align: justify; /* Added justification */
+}
+
+.chooseus-list li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+  font-size: 1.05rem;
+  text-align: justify; /* Added justification */
+}

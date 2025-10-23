@@ -36,3 +36,39 @@
     transform: rotate(360deg);
   }
 }
+.calibri-text {
+  font-family: 'Calibri', 'Segoe UI', sans-serif;
+  font-weight: bold;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+}
+
+.gap-navbar .nav-link {
+  margin: 0 20px; /* adjust gap as needed */
+}
+
+.gap-navbar .nav-link:hover {
+  text-decoration: underline;
+}
+.underline {
+  text-decoration: underline;
+}
+
+/* Apply Calibri and bold text */
+.topnav-links {
+  font-family: 'Calibri', 'Segoe UI', sans-serif;
+  font-weight: bold;
+  font-size: 1.1rem; /* Increased text size */
+}
+
+/* Add spacing between each nav item */
+.nav-item-gap {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+/* Optional hover effect */
+.topnav-links .nav-link:hover,
+.topnav-links .dropdown-toggle:hover {
+  text-decoration: underline;
+}
